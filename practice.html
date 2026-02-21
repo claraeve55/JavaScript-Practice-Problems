@@ -1,0 +1,40 @@
+<html>
+    <head>
+        <title>JavaScript Practice</title>
+    </head>
+    <body>
+        <h3>JavaScript Practice Problem #1</h3>
+  <script>
+            // Times Table
+
+            //Define the times table function
+            function timesTable(number) {
+                for (let i = 1; i <= 12; i++) {
+                    document.write(number + " x " + i + " = " + (number * i) + "<br>");
+                }
+            }
+
+           let num=prompt("Enter a number: ");//Prompt the user for a value
+
+            timesTable(num)//Call the times table function
+            
+</script>
+    <h3>JavaScript Practice Problem #2</h3>
+<script>
+            //Fahrenheit to celsius conversion formula
+
+            //Define the conversion function
+            function fahr2cels(ftemp) {
+                let ctemp = (ftemp - 32) * 5/9;
+                return ctemp;
+            }
+
+            //Call the conversion function with different values
+            document.write ("Fahrenheit 30 ; Celsius " + fahr2cels(30) + "<br>");
+            document.write ("Fahrenheit 10 ; Celsius " + fahr2cels(10) + "<br>");
+            document.write ("Fahrenheit 320 ; Celsius " + fahr2cels(320) + "<br>");
+            document.write ("Fahrenheit 3 ; Celsius " + fahr2cels(3) + "<br>");
+            document.write ("Fahrenheit 97 ; Celsius " + fahr2cels(97) + "<br>");
+        </script>
+    </body>
+</html>
